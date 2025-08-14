@@ -10,4 +10,9 @@ public class Greet {
     public String greet() {
         return  "Welcome to the SpringBoot";
     }
+
+    @GetMapping("/hello2")
+    public String greet2() {
+        return  "Welcome to the SpringBoot";
+    }
 }
